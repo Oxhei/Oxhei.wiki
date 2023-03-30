@@ -1,1 +1,1 @@
-Welcome to the Oxhei wiki!
+Hello
